@@ -1,0 +1,201 @@
+[
+    {
+        "patient_id": "ICU-001",
+        "timestamp": "2025-11-30T10:30:00Z",
+        "demographics": {
+            "age": 68,
+            "gender": "M",
+            "weight_kg": 82,
+            "height_cm": 175,
+            "admission_date": "2025-11-28",
+            "admission_reason": "Pneumonia with sepsis",
+            "comorbidities": ["Type 2 Diabetes", "Hypertension", "COPD"]
+        },
+        "vitals": {
+            "heart_rate": 118,
+            "blood_pressure_systolic": 82,
+            "blood_pressure_diastolic": 52,
+            "respiratory_rate": 26,
+            "oxygen_saturation": 89,
+            "temperature": 38.9,
+            "gcs_score": 13,
+            "supplemental_oxygen": true,
+            "fio2": 0.6
+        },
+        "labs": {
+            "lactate": 4.8,
+            "creatinine": 2.4,
+            "white_blood_cells": 18.5,
+            "hemoglobin": 9.2,
+            "platelets": 85,
+            "potassium": 5.8,
+            "sodium": 138,
+            "bun": 45,
+            "glucose": 245,
+            "procalcitonin": 12.5
+        },
+        "medications": [
+            "Norepinephrine 0.15 mcg/kg/min",
+            "Vancomycin 1g IV q12h",
+            "Piperacillin-tazobactam 4.5g IV q6h",
+            "Insulin drip"
+        ]
+    },
+    {
+        "patient_id": "ICU-002",
+        "timestamp": "2025-11-30T10:30:00Z",
+        "demographics": {
+            "age": 55,
+            "gender": "F",
+            "weight_kg": 68,
+            "height_cm": 165,
+            "admission_date": "2025-11-29",
+            "admission_reason": "Acute respiratory failure - COVID-19",
+            "comorbidities": ["Obesity", "Asthma"]
+        },
+        "vitals": {
+            "heart_rate": 105,
+            "blood_pressure_systolic": 138,
+            "blood_pressure_diastolic": 85,
+            "respiratory_rate": 32,
+            "oxygen_saturation": 86,
+            "temperature": 38.2,
+            "gcs_score": 15,
+            "supplemental_oxygen": true,
+            "fio2": 0.8
+        },
+        "labs": {
+            "lactate": 2.1,
+            "creatinine": 1.1,
+            "white_blood_cells": 12.8,
+            "hemoglobin": 11.5,
+            "platelets": 165,
+            "potassium": 4.2,
+            "d_dimer": 2.5,
+            "ferritin": 1250,
+            "crp": 18.5
+        },
+        "medications": [
+            "High-flow nasal cannula 60L/min",
+            "Dexamethasone 6mg IV daily",
+            "Remdesivir 100mg IV daily",
+            "Enoxaparin 40mg SC daily"
+        ]
+    },
+    {
+        "patient_id": "ICU-003",
+        "timestamp": "2025-11-30T10:30:00Z",
+        "demographics": {
+            "age": 72,
+            "gender": "M",
+            "weight_kg": 90,
+            "height_cm": 180,
+            "admission_date": "2025-11-30",
+            "admission_reason": "STEMI - Post PCI",
+            "comorbidities": ["CAD", "Hyperlipidemia", "Former smoker"]
+        },
+        "vitals": {
+            "heart_rate": 88,
+            "blood_pressure_systolic": 108,
+            "blood_pressure_diastolic": 68,
+            "respiratory_rate": 18,
+            "oxygen_saturation": 96,
+            "temperature": 36.8,
+            "gcs_score": 15,
+            "supplemental_oxygen": true,
+            "fio2": 0.28
+        },
+        "labs": {
+            "lactate": 1.5,
+            "creatinine": 1.3,
+            "white_blood_cells": 9.2,
+            "hemoglobin": 12.8,
+            "platelets": 210,
+            "potassium": 4.0,
+            "troponin": 8.5,
+            "bnp": 850
+        },
+        "medications": [
+            "Aspirin 81mg PO daily",
+            "Ticagrelor 90mg PO BID",
+            "Metoprolol 25mg PO BID",
+            "Atorvastatin 80mg PO daily",
+            "Heparin drip"
+        ]
+    },
+    {
+        "patient_id": "ICU-004",
+        "timestamp": "2025-11-30T10:30:00Z",
+        "demographics": {
+            "age": 45,
+            "gender": "F",
+            "weight_kg": 62,
+            "height_cm": 160,
+            "admission_date": "2025-11-29",
+            "admission_reason": "DKA",
+            "comorbidities": ["Type 1 Diabetes"]
+        },
+        "vitals": {
+            "heart_rate": 102,
+            "blood_pressure_systolic": 95,
+            "blood_pressure_diastolic": 60,
+            "respiratory_rate": 24,
+            "oxygen_saturation": 98,
+            "temperature": 37.0,
+            "gcs_score": 14
+        },
+        "labs": {
+            "lactate": 2.8,
+            "creatinine": 1.6,
+            "white_blood_cells": 14.5,
+            "hemoglobin": 14.2,
+            "platelets": 280,
+            "potassium": 5.5,
+            "sodium": 132,
+            "glucose": 485,
+            "ph": 7.18,
+            "bicarbonate": 12,
+            "anion_gap": 24
+        },
+        "medications": [
+            "Insulin drip",
+            "Normal saline",
+            "Potassium replacement"
+        ]
+    },
+    {
+        "patient_id": "ICU-005",
+        "timestamp": "2025-11-30T10:30:00Z",
+        "demographics": {
+            "age": 38,
+            "gender": "M",
+            "weight_kg": 75,
+            "height_cm": 178,
+            "admission_date": "2025-11-30",
+            "admission_reason": "Post-op monitoring - elective cholecystectomy",
+            "comorbidities": []
+        },
+        "vitals": {
+            "heart_rate": 72,
+            "blood_pressure_systolic": 125,
+            "blood_pressure_diastolic": 78,
+            "respiratory_rate": 14,
+            "oxygen_saturation": 99,
+            "temperature": 36.6,
+            "gcs_score": 15
+        },
+        "labs": {
+            "lactate": 0.8,
+            "creatinine": 0.9,
+            "white_blood_cells": 8.5,
+            "hemoglobin": 14.5,
+            "platelets": 245,
+            "potassium": 4.1,
+            "sodium": 140
+        },
+        "medications": [
+            "Acetaminophen PRN",
+            "Ondansetron PRN"
+        ]
+    }
+]

@@ -1,0 +1,14 @@
+# Google Gemini
+google-generativeai>=0.3.0
+
+# Data processing
+pydantic>=2.0.0
+python-dateutil>=2.8.0
+
+# Utilities
+python-dotenv>=1.0.0
+rich>=13.0.0
+
+# Testing (optional)
+pytest>=7.4.0
+pytest-asyncio>=0.21.0

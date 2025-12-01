@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .card {
+            width: 800px;
+            height: 450px;
+            background: linear-gradient(145deg, #0f3460 0%, #1a1a2e 100%);
+            border-radius: 24px;
+            padding: 50px;
+            box-shadow: 0 25px 80px rgba(0,0,0,0.5);
+            border: 2px solid rgba(255,255,255,0.1);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .icon {
+            font-size: 64px;
+        }
+        .title {
+            color: #ffffff;
+            font-size: 52px;
+            font-weight: 700;
+            margin: 0;
+        }
+        .subtitle {
+            color: #4fc3f7;
+            font-size: 22px;
+            margin-top: 15px;
+            font-weight: 400;
+        }
+        .features {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .feature {
+            background: rgba(79, 195, 247, 0.15);
+            border: 1px solid rgba(79, 195, 247, 0.3);
+            border-radius: 12px;
+            padding: 12px 24px;
+            color: #4fc3f7;
+            font-size: 16px;
+            font-weight: 500;
+        }
+        .bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+        .track {
+            background: linear-gradient(135deg, #00c853 0%, #00e676 100%);
+            color: #000;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 18px;
+        }
+        .powered {
+            color: rgba(255,255,255,0.6);
+            font-size: 16px;
+        }
+        .gemini {
+            color: #4fc3f7;
+            font-weight: 600;
+        }
+        .agents-diagram {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            margin-top: 20px;
+        }
+        .agent-box {
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 8px;
+            padding: 8px 16px;
+            color: #fff;
+            font-size: 12px;
+        }
+        .arrow {
+            color: #4fc3f7;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div>
+            <div class="header">
+                <span class="icon">🏥</span>
+                <div>
+                    <h1 class="title">ICU Guardian</h1>
+                    <p class="subtitle">AI-Powered Patient Deterioration Prediction</p>
+                </div>
+            </div>
+            <div class="agents-diagram">
+                <div class="agent-box">Orchestrator</div>
+                <span class="arrow">→</span>
+                <div class="agent-box">Vitals</div>
+                <div class="agent-box">Labs</div>
+                <span class="arrow">→</span>
+                <div class="agent-box">Risk</div>
+                <span class="arrow">→</span>
+                <div class="agent-box">Recommend</div>
+                <span class="arrow">→</span>
+                <div class="agent-box">Evaluate</div>
+            </div>
+        </div>
+        <div class="features">
+            <span class="feature">🤖 7 AI Agents</span>
+            <span class="feature">⚡ Parallel Processing</span>
+            <span class="feature">🔧 4 Custom Tools</span>
+            <span class="feature">💾 Session Memory</span>
+            <span class="feature">📊 Full Observability</span>
+        </div>
+        <div class="bottom">
+            <span class="track">🌍 Agents for Good</span>
+            <span class="powered">Powered by <span class="gemini">Google Gemini</span></span>
+        </div>
+    </div>
+</body>
+</html>
